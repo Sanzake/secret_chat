@@ -1,0 +1,5 @@
+HOST = "0.0.0.0"
+PORT = 9999
+BUFFER_SIZE = 1024
+CHUNK_SIZE = 4 * 1024
+DB_PATH = "server/users.db"
